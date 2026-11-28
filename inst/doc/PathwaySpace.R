@@ -41,7 +41,7 @@ p_space1 <- buildPathwaySpace(gs1)
 gs_vcount(p_space1)
 
 # Check vertex names
-names(p_space1)
+gs_vertex_attr(p_space1, "name")
 
 # Check signal (initialized with '0')
 vertexSignal(p_space1)
